@@ -1,7 +1,7 @@
 # 🧠 Gitx — Automated GitOps CLI
 
 **Version:** 2.1  
-**Author:** BlackBet Ops  
+**Author:** Funbinet  
 **License:** MIT  
 **Language:** Bash  
 **Dependencies:** `git`, `jq`  
@@ -36,7 +36,7 @@ Built for developers, pentesters, and automation geeks who want **maximum contro
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/BlackBetOps/Gitx.git
+git clone https://github.com/funbinet/Gitx.git
 cd Gitx
 chmod +x gitx.sh
 ```
@@ -163,13 +163,13 @@ sudo apt update && sudo apt install git jq -y
 
 ## 🧾 License
 
-MIT License © 2025 **BlackBet Ops**
+MIT License © 2025 **Funbinet**
 
 ---
 
 ## 💬 Credits
 
-Crafted with ⚙️ precision, 💻 discipline, and 🧠 obsession by **BlackBet Ops**  
+Crafted with ⚙️ precision, 💻 discipline, and 🧠 obsession by **Funbinet**  
 _"Automation is not luxury — it’s survival."_
 
 ---
