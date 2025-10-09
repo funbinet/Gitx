@@ -8,7 +8,6 @@
 **Language:** Bash  
 **Dependencies:** `git`, `jq`  
 **Platform:** Linux (tested on Kali, Ubuntu, Debian-based systems)
-
 ---
 
 ## 🔥 Overview
