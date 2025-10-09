@@ -54,7 +54,7 @@ check_dependencies() {
 }
 
 add_credentials() {
-    echo -e "${YELLOW}[${TOOLNAME}]::[Add Credentials]${RESET}\n"
+    echo -e "\n${YELLOW}[${TOOLNAME}]::[Add Credentials]${RESET}\n"
     read -rp "$(echo -e ${BLUE}[${TOOLNAME}]::[GitHub Username]:${RESET} )" user
     read -rp "$(echo -e ${BLUE}[${TOOLNAME}]::[GitHub Token]:${RESET} )" token
     jq -n --arg user "$user" --arg tok "$token" '{username: $user, token: $tok}' > "$CREDENTIALS_FILE"
