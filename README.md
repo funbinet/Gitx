@@ -1,3 +1,5 @@
+![banner](banner.png)
+
 # 🧠 Gitx — Automated GitOps CLI
 
 **Version:** 2.1  
