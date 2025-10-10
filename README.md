@@ -1,4 +1,4 @@
-![banner](banner.png)
+![banner](gitx.png)
 
 # 🧠 Gitx — Automated GitOps CLI
 
