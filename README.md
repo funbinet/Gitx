@@ -183,4 +183,3 @@ _"Automation is not luxury — it’s survival."_
 ![Version](https://img.shields.io/badge/Version-2.1-yellow?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ```
- [Instagram] [whatsapp] [facebook] [twitter] [Telegram] [DONATE] [Bitcoin] 
