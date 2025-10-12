@@ -6,17 +6,34 @@
 # ────────────────────────────── COLORS ──────────────────────────────
 RED="\e[31m"; GREEN="\e[32m"; YELLOW="\e[33m"; CYAN="\e[36m"; BLUE="\e[34m"; RESET="\e[0m"
 
-banner=$(cat << "EOF"
-#     ██████╗ ██╗████████╗██╗  ██╗
-#    ██╔════╝ ██║╚══██╔══╝╚██╗██╔╝
-#    ██║  ███╗██║   ██║    ╚███╔╝ 
-#    ██║   ██║██║   ██║    ██╔██╗ 
-#    ╚██████╔╝██║   ██║   ██╔╝ ██╗
-#     ╚═════╝ ╚═╝   ╚═╝   ╚═╝  ╚═╝                                 
-EOF
-)
+banner() {
+    art=(
+"  ██████╗ ██╗████████╗██╗  ██╗ "
+" ██╔════╝ ██║╚══██╔══╝╚██╗██╔╝ "
+" ██║  ███╗██║   ██║    ╚███╔╝  "
+" ██║   ██║██║   ██║    ██╔██╗  "
+" ╚██████╔╝██║   ██║   ██╔╝ ██╗ "
+"  ╚═════╝ ╚═╝   ╚═╝   ╚═╝  ╚═╝ "
+    )
 
-echo -e "${YELLOW}$banner${RESET}"
+
+    max_length=0
+    for line in "${art[@]}"; do
+        (( ${#line} > max_length )) && max_length=${#line}
+    done
+
+    border_top="╔$(printf '═%.0s' $(seq 1 $max_length))╗"
+    border_bottom="╚$(printf '═%.0s' $(seq 1 $max_length))╝"
+
+    echo -e "${BLUE}"
+    echo "$border_top"
+    for line in "${art[@]}"; do
+        printf "║%-${max_length}s║\n" "$line"
+    done
+    echo "$border_bottom"
+    echo -e "${RESET}"
+}
+
 
 TOOLNAME="Gitx"
 RESULTS_PATH="$PWD/${TOOLNAME// /_}_results.txt"
@@ -153,6 +170,8 @@ pull_repo() {
 
 main_menu() {
     check_dependencies
+    clear
+    banner
     echo -e "\n${CYAN}[=]::[${TOOLNAME} Started]${RESET}"
 
     while true; do
