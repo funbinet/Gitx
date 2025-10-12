@@ -25,7 +25,7 @@ banner() {
     border_top="╔$(printf '═%.0s' $(seq 1 $max_length))╗"
     border_bottom="╚$(printf '═%.0s' $(seq 1 $max_length))╝"
 
-    echo -e "${BLUE}"
+    echo -e "${GREEN}"
     echo "$border_top"
     for line in "${art[@]}"; do
         printf "║%-${max_length}s║\n" "$line"
